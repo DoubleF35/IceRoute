@@ -15,13 +15,13 @@ of the image: 148 KB instead of 55 MB, of which the route is 431 bytes.
 
 🏆 **First prize — ESA EO MakerSpace Hackathon** (Frascati, June 2026)
 
-[**Live demo**](https://federicofassio.it/IceRoute/) ·
+[**Live demo**](https://iceroutedemo.vercel.app) ·
 [Architecture](docs/architecture.md) ·
 [Model card](docs/model-card.md) ·
 [Decision log (43 entries)](docs/decisions.md) ·
 [Italiano](README.it.md)
 
-<img src="docs/img/console.png" alt="IceRoute console: Sentinel-1 footprint on the globe, ice map, POLARIS route and the downlinked packet" width="100%">
+<a href="https://iceroutedemo.vercel.app"><img src="docs/img/demo.jpg" alt="IceRoute demo: ice map of the Hudson Strait, the direct route with its forbidden stretches and the route IceRoute finds" width="100%"></a>
 
 </div>
 
